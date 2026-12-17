@@ -61,3 +61,7 @@ powershell -ExecutionPolicy Bypass -File .\emu-coldboot.ps1 -Minutes 10
 
 - Whatever you are doing on the emulator when the timer fires is interrupted. App data is kept.
 - Logs are written to `emu-coldboot.log` next to the script.
+
+## License
+
+[MIT](LICENSE). Free to use, modify and share.
